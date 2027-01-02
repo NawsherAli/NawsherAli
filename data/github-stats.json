@@ -1,20 +1,11 @@
 {
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "metrics": {
     "contributions": {
-      "end": "2026-12-26",
-      "start": "2025-12-28",
-      "total": 907,
+      "end": "2027-01-02",
+      "start": "2026-01-04",
+      "total": 891,
       "weeks": [
-        [
-          0,
-          4,
-          4,
-          0,
-          12,
-          0,
-          0
-        ],
         [
           0,
           0,
@@ -473,6 +464,15 @@
           5,
           1,
           0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
         ]
       ]
     },
@@ -491,7 +491,7 @@
         "forks": 0,
         "language": "Python",
         "name": "NawsherAli",
-        "pushed": "2026-12-31",
+        "pushed": "2027-01-01",
         "stars": 0,
         "url": "https://github.com/NawsherAli/NawsherAli"
       }
